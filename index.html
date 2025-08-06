@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Company</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Lighter background for contrast */
+        }
+        /* Custom gradient for hero section */
+        .hero-gradient {
+            background-image: linear-gradient(to right, #6366f1, #8b5cf6); /* Indigo to Violet */
+        }
+        /* Custom shadow for product cards */
+        .card-shadow-hover:hover {
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3); /* Indigo shadow */
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-extrabold text-indigo-700 rounded-md p-2 transition duration-300 hover:text-indigo-900">YourShop</a>
+
+            <!-- Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-indigo-600 font-semibold rounded-md p-2 transition duration-300 transform hover:scale-105">Home</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600 font-semibold rounded-md p-2 transition duration-300 transform hover:scale-105">Shop</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600 font-semibold rounded-md p-2 transition duration-300 transform hover:scale-105">About Us</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600 font-semibold rounded-md p-2 transition duration-300 transform hover:scale-105">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button class="md:hidden text-gray-700 hover:text-indigo-600 focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-24 rounded-b-3xl shadow-2xl mx-4 mt-4">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight drop-shadow-lg">Discover Your Next Favorite Item</h1>
+            <p class="text-xl md:text-2xl mb-10 opacity-95">Explore our wide range of products, crafted with **quality** and **care**.</p>
+            <a href="#" class="bg-white text-indigo-700 hover:bg-gray-100 font-bold py-4 px-10 rounded-full shadow-xl transition duration-300 transform hover:scale-105 hover:shadow-2xl">Shop Now <span class="ml-2">&#x2192;</span></a>
+        </div>
+    </section>
+
+    <!-- Main Content - Product Grid -->
+    <main class="container mx-auto px-4 py-16 flex-grow">
+        <h2 class="text-4xl font-extrabold text-gray-800 mb-12 text-center">Featured Products</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10">
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105 card-shadow-hover">
+                <img src="https://placehold.co/600x400/A78BFA/FFFFFF?text=Stylish+Watch" alt="Product Image 1" class="w-full h-52 object-cover">
+                <div class="p-7">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Stylish Watch</h3>
+                    <p class="text-gray-700 text-base mb-5">A timeless accessory for every moment, blending elegance with precision.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-indigo-600 font-extrabold text-xl">$120.00</span>
+                        <button class="bg-indigo-600 text-white px-5 py-2.5 rounded-full text-base font-semibold hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105 card-shadow-hover">
+                <img src="https://placehold.co/600x400/818CF8/FFFFFF?text=Premium+Headphones" alt="Product Image 2" class="w-full h-52 object-cover">
+                <div class="p-7">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Premium Headphones</h3>
+                    <p class="text-gray-700 text-base mb-5">Experience crystal-clear audio and deep bass for an immersive journey.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-indigo-600 font-extrabold text-xl">$85.00</span>
+                        <button class="bg-indigo-600 text-white px-5 py-2.5 rounded-full text-base font-semibold hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105 card-shadow-hover">
+                <img src="https://placehold.co/600x400/60A5FA/FFFFFF?text=Designer+Backpack" alt="Product Image 3" class="w-full h-52 object-cover">
+                <div class="p-7">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Designer Backpack</h3>
+                    <p class="text-gray-700 text-base mb-5">Stylish and functional, perfect for daily commutes or weekend adventures.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-indigo-600 font-extrabold text-xl">$60.00</span>
+                        <button class="bg-indigo-600 text-white px-5 py-2.5 rounded-full text-base font-semibold hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105 card-shadow-hover">
+                <img src="https://placehold.co/600x400/4F46E5/FFFFFF?text=Smart+Home+Device" alt="Product Image 4" class="w-full h-52 object-cover">
+                <div class="p-7">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Smart Home Device</h3>
+                    <p class="text-gray-700 text-base mb-5">Effortlessly manage your home with cutting-edge technology and convenience.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-indigo-600 font-extrabold text-xl">$199.00</span>
+                        <button class="bg-indigo-600 text-white px-5 py-2.5 rounded-full text-base font-semibold hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-md">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10 mt-auto rounded-t-3xl shadow-inner mx-4 mb-4">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg mb-4">&copy; 2025 YourShop. All rights reserved.</p>
+            <div class="flex flex-col md:flex-row justify-center space-y-2 md:space-y-0 md:space-x-8 mt-4">
+                <a href="#" class="text-gray-400 hover:text-indigo-300 transition duration-300 text-base">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-indigo-300 transition duration-300 text-base">Terms of Service</a>
+                <a href="#" class="text-gray-400 hover:text-indigo-300 transition duration-300 text-base">FAQ</a>
+                <span class="text-gray-400 text-base">Phone: 09573537393</span>
+                <a href="mailto:aleifbvbf@gmail.com" class="text-gray-400 hover:text-indigo-300 transition duration-300 text-base">Email: aleifbvbf@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
